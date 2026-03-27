@@ -1,19 +1,48 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="tr">
 
 <head>
     <meta charset="UTF-8">
-    <title>Flappy Bird</title>
+    <title>Finansal Özgürlük Serüveni</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    
     <link rel="stylesheet" href="css/estilo.css">
     <link rel="stylesheet" href="css/flappy.css">
 </head>
 
 <body class="conteudo">
+
+    <!-- Intro Modal -->
+    <div id="introModal" class="modal-overlay">
+        <div class="modal-content">
+            <h2>Finansal Hedeflerini Belirle</h2>
+            <div class="input-group">
+                <label>Ne almak istiyorsun?</label>
+                <input type="text" id="hedefUrun" placeholder="Örn: Araba, Bilgisayar" value="Araba">
+            </div>
+            <div class="input-group">
+                <label>Aylık Gelirin (₺)</label>
+                <input type="number" id="aylikGelir" placeholder="Örn: 30000" value="30000">
+            </div>
+            <div class="input-group">
+                <label>Hedefin Ücreti (₺)</label>
+                <input type="number" id="hedefUcret" placeholder="Örn: 500000" value="500000">
+            </div>
+            <button id="btnBasla">Serüvene Başla</button>
+        </div>
+    </div>
+
     <div id="topo">
-        <h1>Flappy Bird</h1>
+        <div class="title-container">
+            <h1>Finansal Özgürlük Serüveni</h1>
+            <p class="subtitle">Giderden kaç, birikimleri topla (💰), lüks kahveden (☕) uzak dur!</p>
+        </div>
 
         <div id="repo">
-            <h1><a href="https://github.com/TiagoDiass/flappyBird-js/" target="_blank">Repositório</a></h1>
+            <a href="https://github.com/TiagoDiass/flappyBird-js/" target="_blank">Kaynak Kod</a>
         </div>
     </div>
     
